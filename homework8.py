@@ -1,5 +1,7 @@
 from math import exp, log2, ceil
+from pathlib import Path
 import matplotlib.pyplot as plt
+import numpy as np
 
 
 def bisection(f, a, b, eps=1e-6, max_iter=200):
@@ -43,12 +45,24 @@ def main():
         x = i / 2
         print(f'{x:.1f} | {f(x):.6g}')
     print('\nИнтервал | f(a) | f(b) | Численный корень | Аналитический | Ошибка | Итераций')
+    roots = []
     for a, b, exact in [(-2.5, -1.5, -2), (-0.5, 0.5, 0), (1.5, 2.5, 2)]:
         root, log = bisection(f, a, b, 1e-8)
+        roots.append(root)
         print(f'[{a}, {b}] | {f(a)} | {f(b)} | {root:.10f} | '
               f'{exact} | {abs(root-exact):.3e} | {len(log)}')
     root, log = bisection(f, -3, 3, 1e-8)
     print(f'На [-3, 3]: корень {root}, итераций {len(log)}')
+
+    x = np.linspace(-3, 3, 301)
+    plt.figure()
+    plt.plot(x, f(x))
+    plt.axhline(0, color='black', linewidth=1)
+    plt.plot(roots, [f(r) for r in roots], 'ro')
+    plt.xlabel('x')
+    plt.ylabel('f(x)')
+    plt.title('f(x) = x³ − 4x')
+    plt.savefig(Path(__file__).with_name('roots.png'))
 
     print('\nЗадача 3')
     f = lambda x: exp(x) - 3*x
@@ -61,9 +75,12 @@ def main():
         counts.append(len(log))
         print(f'{eps:.0e} | {len(log)} | {log[-1][5]:.6e} | '
               f'{abs(f(root)):.6e} | {log2(1/eps):.6f} | {ceil(log2(1/eps))}')
+    plt.figure()
     plt.semilogx(tolerances, counts, 'o-')
-    plt.xlabel('eps')
-    plt.ylabel('Итераций')
+    plt.xlabel('Точность ε')
+    plt.ylabel('Число итераций')
+    plt.title('Метод бисекции')
+    plt.savefig(Path(__file__).with_name('iterations.png'))
     plt.show()
 
 
