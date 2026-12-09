@@ -1,5 +1,6 @@
 from math import cos, sin
 from decimal import Decimal
+from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -75,15 +76,20 @@ def main():
     print('\nЗадача 2')
     f = lambda x: x**3 - 2*x + 2
     df = lambda x: 3*x**2 - 2
+    result = newton(f, df, -2)
     show([('Ньютон', '0', newton(f, df, 0, max_iter=10)),
-          ('Ньютон', '-2', newton(f, df, -2)),
+          ('Ньютон', '-2', result),
           ('Секущие', '-2, -1', secant(f, -2, -1)),
           ('Бисекция', '[-2, -1]', bisection(f, -2, -1))])
     x = np.linspace(-3, 3, 500)
     plt.plot(x, f(x))
-    plt.axhline(0, color='black')
+    plt.axhline(0, color='black', linewidth=1)
+    root, _ = result
+    plt.plot(root, f(root), 'ro')
     plt.xlabel('x')
-    plt.ylabel('x**3 - 2*x + 2')
+    plt.ylabel('f(x)')
+    plt.title('f(x) = x³ − 2x + 2')
+    plt.savefig(Path(__file__).with_name('root.png'))
 
     print('\nЗадача 3')
     f = lambda x: cos(x) - 0.5*x
