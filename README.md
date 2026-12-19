@@ -42,4 +42,4 @@ python homework11.py
 
 ---
 
-[← 10. Метод Гаусса](https://github.com/Resolushh/numerical-methods/tree/lesson_10)　·　[12. Интерполяция по табличным данным →](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
+[← 10. Метод Гаусса](https://github.com/Resolushh/numerical-methods/tree/lesson_10)　·　[12. Экзаменационные билеты →](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
