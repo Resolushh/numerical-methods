@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 05
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 05
 
 # Сравнение циклов и NumPy
 
@@ -74,4 +74,4 @@ python compare_numpy_block1.py
 
 ---
 
-[← 04. Массивы NumPy](https://github.com/Resolushh/numerical-methods/tree/lesson_4)　·　[05. Векторизация и агрегатные операции →](https://github.com/Resolushh/numerical-methods/tree/lesson_5)
+[04. Массивы NumPy](https://github.com/Resolushh/numerical-methods/tree/lesson_4)　·　[05. Векторизация и агрегатные операции](https://github.com/Resolushh/numerical-methods/tree/lesson_5)
