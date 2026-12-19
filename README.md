@@ -1,4 +1,17 @@
-# ДЗ. Аппроксимация и МНК
+# ДЗ. Аппроксимация и метод наименьших квадратов
+
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+
+## Запуск
+
+[Исходный код](homework13.py)
+
+```bash
+python -m pip install numpy matplotlib
+python homework13.py
+```
+
+## Метрики качества
 
 R² = 1 - Σ(y - ŷ)² / Σ(y - ȳ)², RMSE = √(Σ(y - ŷ)² / n). Остаток равен y - ŷ.
 
