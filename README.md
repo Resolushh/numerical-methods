@@ -1,11 +1,12 @@
-# Практическая работа. Основы NumPy
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 04
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Основы NumPy
+
+Пять упражнений по созданию массивов, изменению формы, срезам, маскам и средним.
+
+[Python](numpy_exercises.py)
 
 ## Запуск
-
-[Исходный код](numpy_exercises.py)
-
 ```bash
 python -m pip install numpy
 python numpy_exercises.py
@@ -65,3 +66,7 @@ True
 Форма сохранилась: True
 Суммы равны нулю: True
 ```
+
+---
+
+[← 03. Абсолютная и относительная погрешность, округление](https://github.com/Resolushh/numerical-methods/tree/lesson_3)　·　[04. Массивы NumPy →](https://github.com/Resolushh/numerical-methods/tree/lesson_4)
