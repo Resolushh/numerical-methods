@@ -1,11 +1,12 @@
-# ДЗ. Массивы NumPy
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 04
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Массивы NumPy
+
+Пятнадцать заданий по массивам, типам, формам, индексам и операциям.
+
+[Python](homework4.py)　·　[Результаты](homework4_images/task_15.jpg)
 
 ## Запуск
-
-[Исходный код](homework4.py)
-
 ```bash
 python -m pip install numpy
 python homework4.py
@@ -102,3 +103,7 @@ python homework4.py
 Нашел один выброс в строке 7, столбце 2 и заменил его средним около 20.17. Копия перед заменой сохранила исходные измерения. Смена формы сохранила все числа. Broadcasting сработал при поиске выбросов, заполнении пропусков и нормировке, после которой средние близки к нулю и std к единице. Средние по строкам без `keepdims` дали бы неподходящую форму для вычитания.
 
 ![Вывод ДЗ 15](homework4_images/task_15.jpg)
+
+---
+
+[← 04. Основы NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_4)　·　[05. Сравнение циклов и NumPy →](https://github.com/Resolushh/numerical-methods/tree/practice_5)
