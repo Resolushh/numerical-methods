@@ -1,11 +1,12 @@
-# Практическая работа. Матричные преобразования
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 07
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Матричные преобразования
+
+Поворот, отражение, масштабирование и перенос двумерных точек.
+
+[Python](lesson7.py)　·　[График](cloud.png)
 
 ## Запуск
-
-[Исходный код](lesson7.py)
-
 ```bash
 python -m pip install numpy matplotlib
 python lesson7.py
@@ -26,3 +27,7 @@ python lesson7.py
 ![Вывод задачи 2](output_task_2.png)
 
 ![Исходные, преобразованные и восстановленные точки](cloud.png)
+
+---
+
+[← 06. Время и память](https://github.com/Resolushh/numerical-methods/tree/practice_6)　·　[08. Локализация корня и метод половинного деления →](https://github.com/Resolushh/numerical-methods/tree/lesson_8)
