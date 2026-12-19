@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 06
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 06
 
 # Время и память
 
@@ -30,4 +30,4 @@ python lesson6.py
 
 ---
 
-[← 05. Векторизация и агрегатные операции](https://github.com/Resolushh/numerical-methods/tree/lesson_5)　·　[07. Матричные преобразования →](https://github.com/Resolushh/numerical-methods/tree/practice_7)
+[05. Векторизация и агрегатные операции](https://github.com/Resolushh/numerical-methods/tree/lesson_5)　·　[07. Матричные преобразования](https://github.com/Resolushh/numerical-methods/tree/practice_7)
