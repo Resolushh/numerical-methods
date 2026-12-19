@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 08
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 08
 
 # Локализация корня и метод половинного деления
 
@@ -73,4 +73,4 @@ abs(f(корень))       9.121196 * 10**(-7)
 
 ---
 
-[← 07. Матричные преобразования](https://github.com/Resolushh/numerical-methods/tree/practice_7)　·　[09. Метод Ньютона и метод секущих →](https://github.com/Resolushh/numerical-methods/tree/lesson_9)
+[07. Матричные преобразования](https://github.com/Resolushh/numerical-methods/tree/practice_7)　·　[09. Метод Ньютона и метод секущих](https://github.com/Resolushh/numerical-methods/tree/lesson_9)
