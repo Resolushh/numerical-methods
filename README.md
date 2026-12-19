@@ -1,11 +1,12 @@
-# ДЗ. Устойчивость алгоритма и постановка эксперимента
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 02
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Устойчивость алгоритма и постановка эксперимента
+
+Исследование обусловленности, устойчивых формул и точности численных экспериментов.
+
+[Python](dz1.py)　·　[График](dz1_sqrt_error.png)
 
 ## Запуск
-
-[Исходный код](dz1.py)
-
 ```bash
 python -m pip install numpy matplotlib mpmath
 python dz1.py
@@ -86,3 +87,7 @@ python dz1.py
 ### 16. Бонус
 
 При `r = 1` и `mu = 1e-16` вычитание логарифмов дает 0. С `-log1p(mu/r)` получилось около `-1e-16`. [Пример из SciPy](https://github.com/scipy/scipy/issues/11465)
+
+---
+
+[← 01. Погрешности вычислений и устойчивая разность корней](https://github.com/Resolushh/numerical-methods/tree/practice_1)　·　[03. Абсолютная и относительная погрешность, округление →](https://github.com/Resolushh/numerical-methods/tree/lesson_3)
