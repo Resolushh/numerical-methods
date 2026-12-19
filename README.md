@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 02
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 02
 
 # Устойчивость алгоритма и постановка эксперимента
 
@@ -90,4 +90,4 @@ python dz1.py
 
 ---
 
-[← 01. Погрешности вычислений и устойчивая разность корней](https://github.com/Resolushh/numerical-methods/tree/practice_1)　·　[03. Абсолютная и относительная погрешность, округление →](https://github.com/Resolushh/numerical-methods/tree/lesson_3)
+[01. Погрешности вычислений и устойчивая разность корней](https://github.com/Resolushh/numerical-methods/tree/practice_1)　·　[03. Абсолютная и относительная погрешность, округление](https://github.com/Resolushh/numerical-methods/tree/lesson_3)
