@@ -1,30 +1,35 @@
-# Численные методы
+![Численные методы](assets/cover.svg)
 
-Учебные работы по дисциплине «Численные методы». Решения выполнены на Python с использованием NumPy, Matplotlib и mpmath. Каждая ветка содержит отдельную работу и её отчёт.
+[Занятия](#занятия)　·　[Как скачать](#как-скачать)
 
-## Содержание
+## Занятия
 
-| Ветка | Вид работы | Тема |
-| --- | --- | --- |
-| [lesson_1](https://github.com/Resolushh/numerical-methods/tree/lesson_1) | Практическая работа | Погрешности вычислений и устойчивая разность корней |
-| [lesson_2](https://github.com/Resolushh/numerical-methods/tree/lesson_2) | ДЗ | Устойчивость алгоритма и постановка эксперимента |
-| [lesson_3](https://github.com/Resolushh/numerical-methods/tree/lesson_3) | ДЗ | Абсолютная и относительная погрешность, округление |
-| [lesson_4](https://github.com/Resolushh/numerical-methods/tree/lesson_4) | ДЗ | Массивы NumPy |
-| [practice_4](https://github.com/Resolushh/numerical-methods/tree/practice_4) | Практическая работа | Основы NumPy |
-| [lesson_5](https://github.com/Resolushh/numerical-methods/tree/lesson_5) | ДЗ | Векторизация и агрегатные операции |
-| [practice_5](https://github.com/Resolushh/numerical-methods/tree/practice_5) | Практическая работа | Сравнение циклов и NumPy |
-| [lesson_6](https://github.com/Resolushh/numerical-methods/tree/lesson_6) | Практическая работа | Время и память |
-| [lesson_7](https://github.com/Resolushh/numerical-methods/tree/lesson_7) | Практическая работа | Матричные преобразования |
-| [lesson_8](https://github.com/Resolushh/numerical-methods/tree/lesson_8) | ДЗ | Локализация корня и метод половинного деления |
-| [lesson_9](https://github.com/Resolushh/numerical-methods/tree/lesson_9) | ДЗ | Метод Ньютона и метод секущих |
-| [lesson_10](https://github.com/Resolushh/numerical-methods/tree/lesson_10) | ДЗ | Метод Гаусса |
-| [lesson_11](https://github.com/Resolushh/numerical-methods/tree/lesson_11) | ДЗ | Метод Якоби |
-| [lesson_12](https://github.com/Resolushh/numerical-methods/tree/lesson_12) | ДЗ | Интерполяция по табличным данным |
-| [lesson_13](https://github.com/Resolushh/numerical-methods/tree/lesson_13) | ДЗ | Аппроксимация и метод наименьших квадратов |
+По названию темы открывается ветка с пояснениями и отчётом. В последнем столбце можно сразу перейти к основным материалам.
 
-По интерполяции (lesson_12) в журнале сохранена отметка об ознакомлении.
+| № | Тема | Материалы |
+| :-: | :--- | :--- |
+| **01** | [Погрешности вычислений и устойчивая разность корней (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_1) | [Код](https://github.com/Resolushh/numerical-methods/blob/practice_1/sqrt_code.png) · [Результаты](https://github.com/Resolushh/numerical-methods/blob/practice_1/sqrt_output.png) |
+| **02** | [Устойчивость алгоритма и постановка эксперимента (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_2) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_2/dz1.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_2/dz1_sqrt_error.png) |
+| **03** | [Абсолютная и относительная погрешность, округление (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_3) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_3/dz2.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_3/dz2_growth_error.png) |
+| **04** | [Основы NumPy (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_4)<br>[Массивы NumPy (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_4) | [Практика](https://github.com/Resolushh/numerical-methods/blob/practice_4/numpy_exercises.py) · [ДЗ](https://github.com/Resolushh/numerical-methods/blob/lesson_4/homework4.py) |
+| **05** | [Сравнение циклов и NumPy (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_5)<br>[Векторизация и агрегатные операции (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_5) | [Практика](https://github.com/Resolushh/numerical-methods/blob/practice_5/compare_numpy_block1.py) · [ДЗ](https://github.com/Resolushh/numerical-methods/blob/lesson_5/homework5.py) |
+| **06** | [Время и память (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_6) | [Python](https://github.com/Resolushh/numerical-methods/blob/practice_6/lesson6.py) · [График](https://github.com/Resolushh/numerical-methods/blob/practice_6/membership.png) |
+| **07** | [Матричные преобразования (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_7) | [Python](https://github.com/Resolushh/numerical-methods/blob/practice_7/lesson7.py) · [График](https://github.com/Resolushh/numerical-methods/blob/practice_7/cloud.png) |
+| **08** | [Локализация корня и метод половинного деления (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_8) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_8/homework8.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_8/iterations.png) |
+| **09** | [Метод Ньютона и метод секущих (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_9) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_9/homework9.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_9/root.png) |
+| **10** | [Метод Гаусса (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_10) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_10/homework10.py) · [Журнал](https://github.com/Resolushh/numerical-methods/blob/lesson_10/gauss-log.txt) |
+| **11** | [Метод Якоби (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_11) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_11/homework11.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_11/poisson.png) |
+| **12** | [Интерполяция по табличным данным (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_12) | — |
+| **13** | [Аппроксимация и метод наименьших квадратов (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_13) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_13/homework13.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_13/task3_regression.png) |
 
-## Как открыть работу
+По интерполяции в журнале сохранена отметка об ознакомлении.
+
+## Как скачать
+
+<details>
+<summary>Как открыть занятие на компьютере</summary>
+
+Клонируйте репозиторий и выберите ветку. В примере открывается домашнее задание по методу половинного деления.
 
 ```bash
 git clone https://github.com/Resolushh/numerical-methods.git
@@ -32,4 +37,6 @@ cd numerical-methods
 git switch lesson_8
 ```
 
-Команды установки зависимостей и запуска, графики и расчёты приведены в README выбранной ветки.
+Если репозиторий уже есть на компьютере, в его каталоге достаточно выполнить `git fetch origin` и `git switch lesson_8`. Команды запуска и результаты находятся в README выбранной ветки.
+
+</details>
