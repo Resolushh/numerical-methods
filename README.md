@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Ознакомление 12
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Ознакомление 12
 
 # Экзаменационные билеты
 
@@ -8,4 +8,4 @@
 
 ---
 
-[← 11. Метод Якоби](https://github.com/Resolushh/numerical-methods/tree/lesson_11)　·　[13. Аппроксимация и метод наименьших квадратов →](https://github.com/Resolushh/numerical-methods/tree/lesson_13)
+[11. Метод Якоби](https://github.com/Resolushh/numerical-methods/tree/lesson_11)　·　[13. Аппроксимация и метод наименьших квадратов](https://github.com/Resolushh/numerical-methods/tree/lesson_13)
