@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 07
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 07
 
 # Матричные преобразования
 
@@ -30,4 +30,4 @@ python lesson7.py
 
 ---
 
-[← 06. Время и память](https://github.com/Resolushh/numerical-methods/tree/practice_6)　·　[08. Локализация корня и метод половинного деления →](https://github.com/Resolushh/numerical-methods/tree/lesson_8)
+[06. Время и память](https://github.com/Resolushh/numerical-methods/tree/practice_6)　·　[08. Локализация корня и метод половинного деления](https://github.com/Resolushh/numerical-methods/tree/lesson_8)
