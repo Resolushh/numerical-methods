@@ -1,8 +1,10 @@
-# ДЗ 2. Погрешность и округление
+# ДЗ. Абсолютная и относительная погрешность, округление
 
-[Код решения](dz2.py)
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
 
 ## Запуск
+
+[Исходный код](dz2.py)
 
 ```bash
 python -m pip install numpy matplotlib
