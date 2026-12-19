@@ -1,6 +1,17 @@
-# ДЗ 10. Метод Гаусса
+# ДЗ. Метод Гаусса
 
-Запуск командой `python homework10.py`. Нужен NumPy. [Журнал вычислений](gauss-log.txt).
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+
+## Запуск
+
+[Исходный код](homework10.py)
+
+```bash
+python -m pip install numpy
+python homework10.py
+```
+
+[Журнал вычислений](gauss-log.txt).
 
 ## Задача 1
 
