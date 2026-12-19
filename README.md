@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 01
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 01
 
 # Погрешности вычислений и устойчивая разность корней
 
@@ -26,4 +26,4 @@
 
 ---
 
-[02. Устойчивость алгоритма и постановка эксперимента →](https://github.com/Resolushh/numerical-methods/tree/lesson_2)
+[02. Устойчивость алгоритма и постановка эксперимента](https://github.com/Resolushh/numerical-methods/tree/lesson_2)
