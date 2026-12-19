@@ -1,11 +1,12 @@
-# ДЗ. Абсолютная и относительная погрешность, округление
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 03
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Абсолютная и относительная погрешность, округление
+
+Оценка абсолютной и относительной погрешности, значащих цифр и накопления ошибок.
+
+[Python](dz2.py)　·　[График](dz2_growth_error.png)
 
 ## Запуск
-
-[Исходный код](dz2.py)
-
 ```bash
 python -m pip install numpy matplotlib
 python dz2.py
@@ -84,3 +85,7 @@ python dz2.py
 ### 16. Бонус
 
 У среднего через цикл ошибка вышла около 17.44 машинного эпсилона. `sum`, `fsum` и `numpy.mean` совпали на этой выборке, их ошибка около 0.06 эпсилона.
+
+---
+
+[← 02. Устойчивость алгоритма и постановка эксперимента](https://github.com/Resolushh/numerical-methods/tree/lesson_2)　·　[04. Основы NumPy →](https://github.com/Resolushh/numerical-methods/tree/practice_4)
