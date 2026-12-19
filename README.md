@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 09
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 09
 
 # Метод Ньютона и метод секущих
 
@@ -81,4 +81,4 @@ k     Корень           Итераций
 
 ---
 
-[← 08. Локализация корня и метод половинного деления](https://github.com/Resolushh/numerical-methods/tree/lesson_8)　·　[10. Метод Гаусса →](https://github.com/Resolushh/numerical-methods/tree/lesson_10)
+[08. Локализация корня и метод половинного деления](https://github.com/Resolushh/numerical-methods/tree/lesson_8)　·　[10. Метод Гаусса](https://github.com/Resolushh/numerical-methods/tree/lesson_10)
