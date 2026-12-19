@@ -1,4 +1,15 @@
-# Сравнение циклов и NumPy
+# Практическая работа. Сравнение циклов и NumPy
+
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+
+## Запуск
+
+[Исходный код](compare_numpy_block1.py)
+
+```bash
+python -m pip install numpy
+python compare_numpy_block1.py
+```
 
 ## 1. Сумма массива
 
@@ -59,9 +70,3 @@
 Условие `-1 < x < 1` в цикле проще читать. В NumPy нужны скобки вокруг сравнений: `&` выполняется раньше них.
 
 ![Вывод задачи 10](numpy_report_images/task_10.jpg)
-
-## ДЗ 5. Суммы строк и максимумы столбцов
-
-Код в [homework5.py](homework5.py). Для матрицы `(200_000, 5)` NumPy оказался быстрее примерно в 38 раз. `sum(axis=1)`, `max(axis=0)` и `argmax(axis=0)` заменяют два вложенных цикла.
-
-![Вывод ДЗ 5](numpy_report_images/homework_05.jpg)
