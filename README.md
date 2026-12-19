@@ -4,7 +4,7 @@
 
 Взвешенный МНК, полиномиальная аппроксимация и многомерная регрессия.
 
-[Python](homework13.py)　·　[График](task3_regression.png)
+[Условие задания](https://github.com/yaroslavrychikin-crypto/chisl-metod/blob/main/dz/Аппроксимация%2013%20часть.pdf)　·　[Python](homework13.py)　·　[График](task3_regression.png)
 
 ## Запуск
 ```bash
@@ -82,4 +82,4 @@ R² и RMSE рассчитаны без весов по всем 25 точкам
 
 ---
 
-[← 12. Интерполяция по табличным данным](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
+[← 12. Экзаменационные билеты](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
