@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 13
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 13
 
 # Аппроксимация и метод наименьших квадратов
 
@@ -82,4 +82,4 @@ R² и RMSE рассчитаны без весов по всем 25 точкам
 
 ---
 
-[← 12. Экзаменационные билеты](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
+[12. Экзаменационные билеты](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
