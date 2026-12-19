@@ -1,11 +1,12 @@
-# ДЗ. Метод Якоби
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 11
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Метод Якоби
+
+Исследование сходимости итерационного метода для систем линейных уравнений.
+
+[Python](homework11.py)　·　[График](poisson.png)
 
 ## Запуск
-
-[Исходный код](homework11.py)
-
 ```bash
 python -m pip install numpy matplotlib
 python homework11.py
@@ -38,3 +39,7 @@ python homework11.py
 После обменов из условия невязка растёт. При порядке 2, 3, 1, 4 спектральный радиус меньше единицы, и все три запуска дают решение NumPy `[-0.08, 3.48, 1.08, 1.36]`. Начальное приближение меняет начальную ошибку, а матрица итерации остаётся той же. В этом опыте разница между запусками составила три шага.
 
 [Условие задания](https://github.com/yaroslavrychikin-crypto/chisl-metod/blob/main/dz/дз%2011%20часть.pdf)
+
+---
+
+[← 10. Метод Гаусса](https://github.com/Resolushh/numerical-methods/tree/lesson_10)　·　[12. Интерполяция по табличным данным →](https://github.com/Resolushh/numerical-methods/tree/lesson_12)
