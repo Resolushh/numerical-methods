@@ -1,4 +1,15 @@
-# Урок 6. Время и память
+# Практическая работа. Время и память
+
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+
+## Запуск
+
+[Исходный код](lesson6.py)
+
+```bash
+python -m pip install matplotlib
+python lesson6.py
+```
 
 ## 1. Поиск в list и set
 
