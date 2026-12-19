@@ -1,8 +1,10 @@
-# ДЗ 1. Устойчивость алгоритма
+# ДЗ. Устойчивость алгоритма и постановка эксперимента
 
-[Код решения](dz1.py)
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
 
 ## Запуск
+
+[Исходный код](dz1.py)
 
 ```bash
 python -m pip install numpy matplotlib mpmath
