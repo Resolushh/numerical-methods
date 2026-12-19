@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 04
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 04
 
 # Массивы NumPy
 
@@ -106,4 +106,4 @@ python homework4.py
 
 ---
 
-[← 04. Основы NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_4)　·　[05. Сравнение циклов и NumPy →](https://github.com/Resolushh/numerical-methods/tree/practice_5)
+[04. Основы NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_4)　·　[05. Сравнение циклов и NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_5)
