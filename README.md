@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 04
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 04
 
 # Основы NumPy
 
@@ -69,4 +69,4 @@ True
 
 ---
 
-[← 03. Абсолютная и относительная погрешность, округление](https://github.com/Resolushh/numerical-methods/tree/lesson_3)　·　[04. Массивы NumPy →](https://github.com/Resolushh/numerical-methods/tree/lesson_4)
+[03. Абсолютная и относительная погрешность, округление](https://github.com/Resolushh/numerical-methods/tree/lesson_3)　·　[04. Массивы NumPy](https://github.com/Resolushh/numerical-methods/tree/lesson_4)
