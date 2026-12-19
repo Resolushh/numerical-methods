@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 05
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 05
 
 # Векторизация и агрегатные операции
 
@@ -20,4 +20,4 @@ python homework5.py
 
 ---
 
-[← 05. Сравнение циклов и NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_5)　·　[06. Время и память →](https://github.com/Resolushh/numerical-methods/tree/practice_6)
+[05. Сравнение циклов и NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_5)　·　[06. Время и память](https://github.com/Resolushh/numerical-methods/tree/practice_6)
