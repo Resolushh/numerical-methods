@@ -1,3 +1,16 @@
+# ДЗ. Метод Ньютона и метод секущих
+
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+
+## Запуск
+
+[Исходный код](homework9.py)
+
+```bash
+python -m pip install numpy matplotlib
+python homework9.py
+```
+
 ## Задача 1
 
 Решаем уравнение `x**3 - 2*x - 5 = 0` с точностью `10**(-10)`. На концах отрезка `[2, 3]` функция меняет знак: `f(2) = -1`, `f(3) = 16`, значит на этом отрезке есть корень.
