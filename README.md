@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 10
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 10
 
 # Метод Гаусса
 
@@ -42,4 +42,4 @@ python homework10.py
 
 ---
 
-[← 09. Метод Ньютона и метод секущих](https://github.com/Resolushh/numerical-methods/tree/lesson_9)　·　[11. Метод Якоби →](https://github.com/Resolushh/numerical-methods/tree/lesson_11)
+[09. Метод Ньютона и метод секущих](https://github.com/Resolushh/numerical-methods/tree/lesson_9)　·　[11. Метод Якоби](https://github.com/Resolushh/numerical-methods/tree/lesson_11)
