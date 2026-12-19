@@ -1,11 +1,12 @@
-# Практическая работа. Сравнение циклов и NumPy
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 05
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Сравнение циклов и NumPy
+
+Десять экспериментов с векторизацией, broadcasting и агрегатными операциями.
+
+[Python](compare_numpy_block1.py)
 
 ## Запуск
-
-[Исходный код](compare_numpy_block1.py)
-
 ```bash
 python -m pip install numpy
 python compare_numpy_block1.py
@@ -70,3 +71,7 @@ python compare_numpy_block1.py
 Условие `-1 < x < 1` в цикле проще читать. В NumPy нужны скобки вокруг сравнений: `&` выполняется раньше них.
 
 ![Вывод задачи 10](numpy_report_images/task_10.jpg)
+
+---
+
+[← 04. Массивы NumPy](https://github.com/Resolushh/numerical-methods/tree/lesson_4)　·　[05. Векторизация и агрегатные операции →](https://github.com/Resolushh/numerical-methods/tree/lesson_5)
