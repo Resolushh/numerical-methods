@@ -1,4 +1,15 @@
-# Урок 7. Матричные преобразования
+# Практическая работа. Матричные преобразования
+
+[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+
+## Запуск
+
+[Исходный код](lesson7.py)
+
+```bash
+python -m pip install numpy matplotlib
+python lesson7.py
+```
 
 ## 1. Шестиугольник
 
