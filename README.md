@@ -1,11 +1,12 @@
-# ДЗ. Метод Ньютона и метод секущих
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 09
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Метод Ньютона и метод секущих
+
+Сравнение методов нахождения корней и их сходимости.
+
+[Python](homework9.py)　·　[График](root.png)
 
 ## Запуск
-
-[Исходный код](homework9.py)
-
 ```bash
 python -m pip install numpy matplotlib
 python homework9.py
@@ -77,3 +78,7 @@ k     Корень           Итераций
 ```
 
 С ростом k корень уменьшается, а число итераций меняется с 4 до 5. При повышении точности понадобилось 3, 3 и 4 шага: уже третий шаг дает результат в пределах точности float. Квадратичная сходимость примерно удваивает число верных знаков за шаг, поэтому прибавка одной итерации на каждые два знака здесь не наблюдается.
+
+---
+
+[← 08. Локализация корня и метод половинного деления](https://github.com/Resolushh/numerical-methods/tree/lesson_8)　·　[10. Метод Гаусса →](https://github.com/Resolushh/numerical-methods/tree/lesson_10)
