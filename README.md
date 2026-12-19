@@ -19,10 +19,10 @@
 | **09** | [Метод Ньютона и метод секущих (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_9) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_9/homework9.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_9/root.png) |
 | **10** | [Метод Гаусса (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_10) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_10/homework10.py) · [Журнал](https://github.com/Resolushh/numerical-methods/blob/lesson_10/gauss-log.txt) |
 | **11** | [Метод Якоби (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_11) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_11/homework11.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_11/poisson.png) |
-| **12** | [Интерполяция по табличным данным (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_12) | — |
+| **12** | [Экзаменационные билеты (ознакомление)](https://github.com/Resolushh/numerical-methods/tree/lesson_12) | [Билеты](https://github.com/yaroslavrychikin-crypto/bileti/blob/main/chisel_method.pdf) |
 | **13** | [Аппроксимация и метод наименьших квадратов (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_13) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_13/homework13.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_13/task3_regression.png) |
 
-По интерполяции в журнале сохранена отметка об ознакомлении.
+Среди заданий от 16 декабря в журнале приложены экзаменационные билеты и условие работы по аппроксимации. Отправлены отметка об ознакомлении и решение ДЗ 13.
 
 ## Как скачать
 
