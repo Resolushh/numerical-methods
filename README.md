@@ -1,11 +1,12 @@
-# Практическая работа. Время и память
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Практика 06
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Время и память
+
+Эксперименты с поиском в коллекциях и созданием списка квадратов.
+
+[Python](lesson6.py)　·　[График](membership.png)
 
 ## Запуск
-
-[Исходный код](lesson6.py)
-
 ```bash
 python -m pip install matplotlib
 python lesson6.py
@@ -26,3 +27,7 @@ python lesson6.py
 ![Вывод задачи 2](output_task_2.png)
 
 ![Время и память для списка квадратов](squares.png)
+
+---
+
+[← 05. Векторизация и агрегатные операции](https://github.com/Resolushh/numerical-methods/tree/lesson_5)　·　[07. Матричные преобразования →](https://github.com/Resolushh/numerical-methods/tree/practice_7)
