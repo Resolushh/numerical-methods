@@ -1,11 +1,12 @@
-# ДЗ. Метод Гаусса
+[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 10
 
-[← Все работы](https://github.com/Resolushh/numerical-methods/tree/main)
+# Метод Гаусса
+
+Решение систем линейных уравнений и исследование выбора ведущего элемента.
+
+[Python](homework10.py)　·　[Журнал](gauss-log.txt)
 
 ## Запуск
-
-[Исходный код](homework10.py)
-
 ```bash
 python -m pip install numpy
 python homework10.py
@@ -38,3 +39,7 @@ python homework10.py
 В A диагональное преобладание сохраняется на прямом ходе, поэтому ведущие элементы ненулевые. В B без перестановки первый множитель для третьей строки равен 12. При выборе ведущего элемента делим на 12 и получаем множители не больше единицы по модулю. Здесь разница в точности на уровне округления, а число обусловленности одинаковое, поскольку B получена перестановкой столбцов A.
 
 [Условие задания](https://github.com/yaroslavrychikin-crypto/chisl-metod/blob/main/dz/дз%2010%20часть.pdf)
+
+---
+
+[← 09. Метод Ньютона и метод секущих](https://github.com/Resolushh/numerical-methods/tree/lesson_9)　·　[11. Метод Якоби →](https://github.com/Resolushh/numerical-methods/tree/lesson_11)
