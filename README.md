@@ -1,4 +1,4 @@
-[← Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 03
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 ДЗ 03
 
 # Абсолютная и относительная погрешность, округление
 
@@ -88,4 +88,4 @@ python dz2.py
 
 ---
 
-[← 02. Устойчивость алгоритма и постановка эксперимента](https://github.com/Resolushh/numerical-methods/tree/lesson_2)　·　[04. Основы NumPy →](https://github.com/Resolushh/numerical-methods/tree/practice_4)
+[02. Устойчивость алгоритма и постановка эксперимента](https://github.com/Resolushh/numerical-methods/tree/lesson_2)　·　[04. Основы NumPy](https://github.com/Resolushh/numerical-methods/tree/practice_4)
