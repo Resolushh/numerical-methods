@@ -1,6 +1,6 @@
 ![Численные методы](assets/cover.svg)
 
-[Занятия](#занятия)　·　[Как скачать](#как-скачать)
+[Занятия](#занятия)　·　[Методические материалы](#методические-материалы)　·　[Как скачать](#как-скачать)
 
 ## Занятия
 
@@ -23,6 +23,10 @@
 | **13** | [Аппроксимация и метод наименьших квадратов (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_13) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_13/homework13.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_13/task3_regression.png) |
 
 Среди заданий от 16 декабря в журнале приложены экзаменационные билеты и условие работы по аппроксимации. Отправлены отметка об ознакомлении и решение ДЗ 13.
+
+## Методические материалы
+
+[Лекции, примеры и условия заданий](https://github.com/Resolushh/numerical-methods/tree/codex/materials) — материалы преподавателя по всем темам курса.
 
 ## Как скачать
 
