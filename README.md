@@ -26,7 +26,7 @@
 
 ## Методические материалы
 
-[Лекции, примеры и условия заданий](https://github.com/Resolushh/numerical-methods/tree/codex/materials) — материалы преподавателя по всем темам курса.
+[Лекции, примеры и условия заданий](https://github.com/Resolushh/numerical-methods/tree/materials) — материалы преподавателя по всем темам курса.
 
 ## Как скачать
 
