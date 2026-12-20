@@ -1,42 +1,55 @@
-![Численные методы](assets/cover.svg)
+[Все занятия](https://github.com/Resolushh/numerical-methods/tree/main)　 /　 Методические материалы
 
-[Занятия](#занятия)　·　[Как скачать](#как-скачать)
+# Методические материалы
 
-## Занятия
+Оригинальные лекции, примеры и условия домашних заданий по дисциплине «Численные методы». Материалы подготовлены преподавателем курса.
 
-По названию темы открывается ветка с пояснениями и отчётом. В последнем столбце можно сразу перейти к основным материалам.
+[Лекции](#лекции)　·　[Примеры](#примеры)　·　[Условия домашних заданий](#условия-домашних-заданий)
 
-| № | Тема | Материалы |
+## Лекции
+
+| № | Тема | Материал |
 | :-: | :--- | :--- |
-| **01** | [Погрешности вычислений и устойчивая разность корней (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_1) | [Код](https://github.com/Resolushh/numerical-methods/blob/practice_1/sqrt_code.png) · [Результаты](https://github.com/Resolushh/numerical-methods/blob/practice_1/sqrt_output.png) |
-| **02** | [Устойчивость алгоритма и постановка эксперимента (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_2) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_2/dz1.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_2/dz1_sqrt_error.png) |
-| **03** | [Абсолютная и относительная погрешность, округление (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_3) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_3/dz2.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_3/dz2_growth_error.png) |
-| **04** | [Основы NumPy (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_4)<br>[Массивы NumPy (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_4) | [Практика](https://github.com/Resolushh/numerical-methods/blob/practice_4/numpy_exercises.py) · [ДЗ](https://github.com/Resolushh/numerical-methods/blob/lesson_4/homework4.py) |
-| **05** | [Сравнение циклов и NumPy (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_5)<br>[Векторизация и агрегатные операции (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_5) | [Практика](https://github.com/Resolushh/numerical-methods/blob/practice_5/compare_numpy_block1.py) · [ДЗ](https://github.com/Resolushh/numerical-methods/blob/lesson_5/homework5.py) |
-| **06** | [Время и память (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_6) | [Python](https://github.com/Resolushh/numerical-methods/blob/practice_6/lesson6.py) · [График](https://github.com/Resolushh/numerical-methods/blob/practice_6/membership.png) |
-| **07** | [Матричные преобразования (практика)](https://github.com/Resolushh/numerical-methods/tree/practice_7) | [Python](https://github.com/Resolushh/numerical-methods/blob/practice_7/lesson7.py) · [График](https://github.com/Resolushh/numerical-methods/blob/practice_7/cloud.png) |
-| **08** | [Локализация корня и метод половинного деления (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_8) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_8/homework8.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_8/iterations.png) |
-| **09** | [Метод Ньютона и метод секущих (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_9) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_9/homework9.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_9/root.png) |
-| **10** | [Метод Гаусса (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_10) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_10/homework10.py) · [Журнал](https://github.com/Resolushh/numerical-methods/blob/lesson_10/gauss-log.txt) |
-| **11** | [Метод Якоби (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_11) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_11/homework11.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_11/poisson.png) |
-| **12** | [Экзаменационные билеты (ознакомление)](https://github.com/Resolushh/numerical-methods/tree/lesson_12) | [Билеты](https://github.com/yaroslavrychikin-crypto/bileti/blob/main/chisel_method.pdf) |
-| **13** | [Аппроксимация и метод наименьших квадратов (ДЗ)](https://github.com/Resolushh/numerical-methods/tree/lesson_13) | [Python](https://github.com/Resolushh/numerical-methods/blob/lesson_13/homework13.py) · [График](https://github.com/Resolushh/numerical-methods/blob/lesson_13/task3_regression.png) |
+| **01** | Введение в численные методы | [MD](lectures/1.md) |
+| **02** | Абсолютная и относительная погрешность, округление | [MD](lectures/2.md) |
+| **03** | Устойчивость алгоритма и постановка эксперимента | [MD](lectures/3.md) |
+| **04** | Массивы NumPy и базовые операции | [MD](lectures/4.md) |
+| **05** | Векторизация и сравнение циклов с NumPy | [MD](lectures/5.md) |
+| **06** | Сравнение времени, памяти и визуализация | [MD](lectures/6.md) |
+| **07** | Матрицы, линейная алгебра и визуализация данных | [PDF](lectures/7%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **08** | Локализация корня и метод половинного деления | [PDF](lectures/8%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **09** | Метод Ньютона и метод секущих | [PDF](lectures/9%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **10** | СЛАУ и метод Гаусса | [PDF](lectures/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%20%D0%B3%D0%B0%D1%83%D1%81%D1%81%D0%B0%2010%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **11** | Итерационный метод Якоби | [PDF](lectures/%D0%AF%D0%BA%D0%BE%D0%B1%D0%B8%2011%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **12** | Интерполяция по табличным данным | [PDF](lectures/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BF%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%BC%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%2012%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **13** | Аппроксимация и метод наименьших квадратов | [PDF](lectures/%D0%90%D0%BF%D1%80%D0%BE%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F%2013%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **14** | Численное дифференцирование по табличным данным | [PDF](lectures/14%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **15** | Методы прямоугольников и трапеций | [HTML](lectures/15%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.html) |
 
-Среди заданий от 16 декабря в журнале приложены экзаменационные билеты и условие работы по аппроксимации. Отправлены отметка об ознакомлении и решение ДЗ 13.
+## Примеры
 
-## Как скачать
+[Готовые примеры по массивам NumPy](lectures/4%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B.md)
 
-<details>
-<summary>Как открыть занятие на компьютере</summary>
+## Условия домашних заданий
 
-Клонируйте репозиторий и выберите ветку. В примере открывается домашнее задание по методу половинного деления.
+Номера в таблице соответствуют названиям файлов преподавателя. Фактически назначенные задания и их решения указаны в [каталоге работ](https://github.com/Resolushh/numerical-methods/tree/main).
 
-```bash
-git clone https://github.com/Resolushh/numerical-methods.git
-cd numerical-methods
-git switch lesson_8
-```
+| № | Тема | Условие |
+| :-: | :--- | :--- |
+| **01** | Погрешности и округление | [PDF](dz/dz1.pdf) |
+| **02** | Устойчивость алгоритма | [PDF](dz/dz2.pdf) |
+| **03** | Массивы NumPy | [HTML](dz/dz3.html) |
+| **05** | Векторизация и агрегатные операции | [MD](dz/dz5.md) |
+| **06** | Время и память | [MD](dz/dz6.md) |
+| **08** | Метод половинного деления | [PDF](dz/8%20%D0%B4%D0%B7.pdf) |
+| **09** | Метод Ньютона и метод секущих | [PDF](dz/9%20%D0%B4%D0%B7.pdf) |
+| **10** | Метод Гаусса | [PDF](dz/%D0%B4%D0%B7%2010%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **11** | Метод Якоби | [PDF](dz/%D0%B4%D0%B7%2011%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **12** | Интерполяция | [PDF](dz/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BF%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D1%82.%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC%20%D0%B4%D0%B7%2012%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
+| **13** | Аппроксимация и МНК | [PDF](dz/%D0%90%D0%BF%D0%BF%D1%80%D0%BE%D0%BA%D1%81%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D1%8F%2013%20%D1%87%D0%B0%D1%81%D1%82%D1%8C.pdf) |
 
-Если репозиторий уже есть на компьютере, в его каталоге достаточно выполнить `git fetch origin` и `git switch lesson_8`. Команды запуска и результаты находятся в README выбранной ветки.
+## Источник
 
-</details>
+[Репозиторий преподавателя](https://github.com/yaroslavrychikin-crypto/chisl-metod/tree/0af6f22870b7d4eb07ab5d29f9af68a1262f0073)
+
+Файлы сохранены в исходных форматах. Для просмотра HTML-материалов с формулами скачайте файл и откройте его в браузере.

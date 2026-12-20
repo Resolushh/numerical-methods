@@ -1,0 +1,3 @@
+# Preserve imported teaching materials byte-for-byte.
+/lectures/** -text
+/dz/** -text
